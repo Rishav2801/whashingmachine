@@ -1,4 +1,4 @@
-# whashingmachine
+#Purifier
 ai gen washingmachine 
 Create a modern, highly interactive single-page website that visually explains the complete water purification process inside a purifier machine.
 The website should feel futuristic, educational, cinematic, and smooth with premium UI/UX animations.
